@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ku" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ڕێکخەری وانە و ئەرکەکان - وەشانی ٣</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="header-top">
+        <div>
+          <h1>ڕێکخەری وانە و ئەرکەکان</h1>
+          <p>سیستەمی بەڕێوەبردنی ئەرکی خوێندکارانی IT</p>
+        </div>
+        <button id="themeToggleBtn" class="theme-btn">🌙 دۆخی تاریک</button>
+      </div>
+    </header>
+
+    <!-- بەشی ئامارەکان -->
+    <div class="stats">
+      <div class="stat-box">
+        <span id="totalCount">0</span>
+        <small>کۆی گشتی</small>
+      </div>
+      <div class="stat-box pending">
+        <span id="pendingCount">0</span>
+        <small>ماوە</small>
+      </div>
+      <div class="stat-box completed">
+        <span id="completedCount">0</span>
+        <small>تەواوبوو</small>
+      </div>
+    </div>
+
+    <!-- فۆڕمی زیادکردن و دەستکاریکردن -->
+    <div class="form">
+      <input type="text" id="titleInput" placeholder="ناوی ئەرکەکە (بۆ نموونە: ڕاپۆرتی C#)">
+      <div class="row-three">
+        <input type="text" id="subjectInput" placeholder="ناوی وانە">
+        <input type="date" id="dateInput">
+        <select id="priorityInput">
+          <option value="low">گرنگی: ئاسایی</option>
+          <option value="medium" selected>گرنگی: مامناوەند</option>
+          <option value="high">گرنگی: بەپەلە</option>
+        </select>
+      </div>
+      <div class="form-actions">
+        <button id="addBtn">+ زیادکردنی ئەرک</button>
+        <button id="cancelEditBtn" class="cancel-btn" style="display: none;">هەڵوەشاندنەوە</button>
+      </div>
+    </div>
+
+    <!-- خانەی گەڕان -->
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="🔍 گەڕان بەپێی ناوی ئەرک یان وانە...">
+    </div>
+
+    <!-- دوگمەکانی فلتەرکردن -->
+    <div class="controls">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">هەموو</button>
+        <button class="filter-btn" data-filter="pending">ماوەکان</button>
+        <button class="filter-btn" data-filter="completed">تەواوبووەکان</button>
+      </div>
+      <button id="clearCompletedBtn" class="clear-btn">پاککردنەوەی تەواوبووەکان</button>
+    </div>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
